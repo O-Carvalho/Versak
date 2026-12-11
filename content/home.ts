@@ -11,7 +11,7 @@ export const hero = {
   estatisticas: [
     { valor: "30+", rotulo: "Projetos entregues" },
     { valor: "2x", rotulo: "ROI mínimo" },
-    { valor: "+R$15MM", rotulo: "Em lucro entregue" },
+    { valor: "+R$15MM", rotulo: "De resultado em valor econômico" },
   ],
   cartoes: [
     { titulo: "Retorno garantido", texto: "ROI mínimo de 2x o investimento." },
@@ -85,7 +85,7 @@ export const fundador = {
     { valor: "30+", rotulo: "Projetos de consultoria em Lean Manufacturing entregues" },
     { valor: "15+", rotulo: "Projetos em gerenciamento de contratos multidisciplinares" },
     { valor: "250MM", rotulo: "Gerenciados em projetos de aplicação" },
-    { valor: "300+", rotulo: "Pessoas treinadas in company" },
+    { valor: "400+", rotulo: "Pessoas treinadas in company" },
     { valor: "20+", rotulo: "Nichos de mercado atendidos" },
     { valor: "10+", rotulo: "Anos de experiência em melhoria de processos" },
   ],
