@@ -25,6 +25,7 @@ export function Fundador() {
                   sizes="448px"
                   quality={100}
                   className="object-cover object-[50%_30%]"
+                  style={{ transformOrigin: "0 0", transform: "translate(-31.6%, -12%) scale(1.7)" }}
                 />
               </div>
             </div>
