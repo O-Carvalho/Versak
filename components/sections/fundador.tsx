@@ -22,8 +22,9 @@ export function Fundador() {
                   src="/fundador/victor-saura.jpg"
                   alt={fundador.nome}
                   fill
-                  sizes="224px"
-                  className="object-cover"
+                  sizes="448px"
+                  quality={100}
+                  className="object-cover object-[50%_30%]"
                 />
               </div>
             </div>
